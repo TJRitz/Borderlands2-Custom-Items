@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: TJ Ritz's Borderlands 2 Save Editor
+    url: https://github.com/TJRitz/Gibbed.Borderlands2
+    about: The editor itself — bugs and feature requests go there.
+  - name: Discord
+    url: https://discord.gg/nk88RvaUnB
+    about: Talk gear, get help with a submission, or show off your item.

@@ -1,0 +1,86 @@
+name: Submit an item
+description: Share a modded Borderlands 2 item with the community catalog
+title: "[Item] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your gear! Fill this in and TJ/Aurora will verify
+        the code in the editor and add it to the catalog. A screenshot of
+        the item in game is required — any level is fine, it just has to
+        show what the item looks like.
+  - type: input
+    id: name
+    attributes:
+      label: Item name
+      description: What you call it. This is the name shown in the editor.
+      placeholder: "e.g. Wisp Jar — Blue (Shock)"
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author credit
+      description: The name shown as the maker in the editor. Your own work only.
+      placeholder: "Your name or handle"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Item type
+      options:
+        - Pistol
+        - SMG
+        - Assault Rifle
+        - Shotgun
+        - Sniper Rifle
+        - Rocket Launcher
+        - Shield
+        - Grenade Mod
+        - Class Mod
+        - Relic
+        - Usable Item
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: BL2 code
+      description: Copy the code from TJ Ritz's Borderlands 2 Save Editor (select the item, copy code). One code, on one line.
+      placeholder: "BL2(...)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What does it do, and what makes it modded? Say what it needs to work (a DLC, UCP or another mod, the Cheat Engine bypass for hybrids).
+    validations:
+      required: true
+  - type: input
+    id: level
+    attributes:
+      label: Level (optional)
+      description: The level in your screenshot/code. Informational only — the editor re-levels Custom Items to the player's cap.
+      placeholder: "e.g. 80 OP10"
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (required)
+      description: Drag a screenshot of the item in game into this box. Any level is fine — it just has to show what the item looks like. Submissions without a screenshot don't get merged.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I made or verified this code in TJ Ritz's Borderlands 2 Save Editor, and it loads as the item described.
+          required: true
+        - label: This is my own item (or I have the maker's permission and credited them).
+          required: true
+        - label: The screenshot shows this item in game.
+          required: true
