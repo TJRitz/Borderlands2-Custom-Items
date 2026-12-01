@@ -131,7 +131,7 @@
       "code": "BL2(BwAAAAB+9gknDQ6wEBFQKAIEBcQHRAHj//////////8AoxgBAeM=)",
       "screenshot": "screenshots/legendary-siren-antagonist.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — unverified. Treat as Bank only unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod).",
+      "note": "Hybrid — unverified. Treat as Bank only unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod).",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -142,7 +142,7 @@
       "code": "BL2(hwAAAACTTwBER4M/EAGFVqLgRcGLghcFLwpeFLwoeFHwovBCAYzi)",
       "screenshot": "screenshots/insta-kill-launcher-1.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -153,7 +153,7 @@
       "code": "BL2(hwAAAACIdwFB54IDCQGFTiAEQ0GB8P+/GwpeFChQOlFoonhEkYri)",
       "screenshot": "screenshots/insta-kill-launcher-2.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -164,7 +164,7 @@
       "code": "BL2(hwAAAADSqgBBB4M/CAGFbqIgQzGKAgWKGwoUKChQUKDEQvk=)",
       "screenshot": "screenshots/insta-kill-launcher-3.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -175,7 +175,7 @@
       "code": "BL2(hwAAAADFPAACaINADAGFkkJRg+IKJRgDHBSEGMEYgjEEY/iCoozh)",
       "screenshot": "screenshots/unlimited-ammo-conference-call.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -186,7 +186,7 @@
       "code": "BL2(hwAAAAA6IAACaINADAGFkkJRg+IKJRgDHJRgDMEYgjEEY/iCoozh)",
       "screenshot": "screenshots/rapid-conference-call.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -197,7 +197,7 @@
       "code": "BL2(hwAAAADnPQCE5wRACgGF6sMIxoAQIxhDMIZgDMEYgjEEY/g=)",
       "screenshot": "screenshots/infinity-38-2-fire-rate.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -208,7 +208,7 @@
       "code": "BL2(hwAAAACLBACEhgM/CgGF3mIoxBCMoROFIoZOFJ0oOlEIYxBBkori)",
       "screenshot": "screenshots/rocket-assault-rifle.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -219,7 +219,7 @@
       "code": "BL2(hwAAAACgHgCEhgM/CgGF3mIoxBCMYRSFIoZRFBgYRlEIY4DCwIri)",
       "screenshot": "screenshots/nuke-assault-rifle.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -230,7 +230,7 @@
       "code": "BL2(hwAAAADpbABBB4M/CAGFbqJAiDGKAiEGQgyEGMEYgjEEY/g=)",
       "screenshot": "screenshots/unlimited-ammo-nuke-launcher.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -241,7 +241,7 @@
       "code": "BL2(hwAAAAB2KgACqIBADAGFikBBiDGKAiEGQgyEGKMoEGKMovg=)",
       "screenshot": "screenshots/unlimited-ammo-nuke-shotgun.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -252,7 +252,7 @@
       "code": "BL2(hwAAAABr7wCEhgM/CgGFBmMIxhCMIRhDMIZgDMEYgjEEY7jEoIzh)",
       "screenshot": "screenshots/mini-gun.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -263,7 +263,7 @@
       "code": "BL2(hwAAAAAK+wCEhgM/CgGF3mIoxEAApROFIoZOFJ0oOlEQQBFBkori)",
       "screenshot": "screenshots/rocket-jumper.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -274,7 +274,7 @@
       "code": "BL2(hwAAAAAjeACHRwRA/g+FssOIhXEAAwXKAYxRFB0wNGBwgpmCwYri)",
       "screenshot": "screenshots/nuke-pistol.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -285,7 +285,7 @@
       "code": "BL2(hwAAAACNQgCE5wRACgGF6sOABpMOoxkKCpQJGLkYcjEYQ9mEQYzh)",
       "screenshot": "screenshots/madhous-pistol.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -296,7 +296,7 @@
       "code": "BL2(hwAAAAB2RACE5wRACgGF6sOIhcGLAiEGQgwKFNBgEGK8QuFCgRHj)",
       "screenshot": "screenshots/norfleet-infinity.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -307,7 +307,7 @@
       "code": "BL2(hwAAAABwDglBR4M/CAGFqkJBg+KAsBkGQgwJKBJQJKBIQCmD0oDw)",
       "screenshot": "screenshots/modded-rubi.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -318,7 +318,7 @@
       "code": "BL2(hwAAAAA/HQBAqARBDgGFxmL5/y+N5f///////xNY/v/3YtHBYozl)",
       "screenshot": "screenshots/mega-jump-gun.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -329,7 +329,7 @@
       "code": "BL2(BwAAAAAm0wAVEWSg4xFQaFdEV0RXRFdEV0RXRFdEV0RXxA==)",
       "screenshot": "screenshots/1m-shield.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -340,7 +340,7 @@
       "code": "BL2(BwAAAABkfwAWEWqg4/9Q6FbEVsRWBFfEBgQHRAeEB8RWxP//WsQ=)",
       "screenshot": "screenshots/rainbow-bee.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -351,7 +351,7 @@
       "code": "BL2(BwAAAADUcQAWEWqgwxBQ6AFEBQQIBFcEB8QGxP////9WxP//WsQ=)",
       "screenshot": "screenshots/firepluscorrosive-bee.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -362,7 +362,7 @@
       "code": "BL2(BwAAAAAuLQkAFQegEBFQ6P+/AqIdQwsDBkMGQwdDCIMVw///AOI=)",
       "screenshot": "screenshots/modded-magic-missile.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -373,7 +373,7 @@
       "code": "BL2(BwAAAABWsgAACy7YIBFQKACABoAHBAdEB8QGRAVABUAFwA==)",
       "screenshot": "screenshots/modded-vitality-relic.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -384,7 +384,7 @@
       "code": "BL2(BwAAAAC8aAADCzTYYBFQKACABkAFQAVABUAFQAVABUAFwA==)",
       "screenshot": "screenshots/modded-strength-relic.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -395,7 +395,7 @@
       "code": "BL2(BwAAAADBCgAcC2bYIBFQKABABEAEQARABEAEAAxABEAEwA==)",
       "screenshot": "screenshots/modded-xp-relic.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -406,7 +406,7 @@
       "code": "BL2(BwAAAADyCQAFDWyh4xFQqAeBB4EHgQeBB4EHgQeBB4EHgQ8BAME=)",
       "screenshot": "screenshots/unstoppable-pointman.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -417,7 +417,7 @@
       "code": "BL2(BwAAAAAqfAANDXyhIxBQ6AbBBsEGwQbBBsEGwQbBBsEGARwBAME=)",
       "screenshot": "screenshots/breakneck-banshee-plus22-fleet.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -428,7 +428,7 @@
       "code": "BL2(BwAAAACqNQQAAwEYcBBQKG0EbQRthFcEbQRtBG0EbQRtxA==)",
       "screenshot": "screenshots/modded-rough-rider.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {
@@ -439,7 +439,7 @@
       "code": "BL2(hwAAAAA88QCE5wRACgGF6sOAhYEQ4wHG/38LGBww/v8rxPj/jxHj)",
       "screenshot": "screenshots/slag-infinity.png",
       "date_added": "2026-12-01",
-      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.",
+      "note": "Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.",
       "group": "Hybrids — Bank / sanity check off"
     },
     {

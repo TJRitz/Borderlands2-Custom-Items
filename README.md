@@ -42,8 +42,9 @@ Borderlands 2 Save Editor and produce the item described. See
 - Credit stays with the maker — don't submit someone else's item as your own.
 - Say what the item needs: some modded gear only works with a mod installed
   in game, some needs a DLC, and hybrids (impossible part combos) are deleted
-  by the game's sanity check unless it is disabled — via an
-  [OpenBLCMM](https://github.com/BLCM/OpenBLCMM) hex edit or the
+  by the game's sanity check unless it is disabled — via Settings →
+  Game Patches in the editor, an
+  [OpenBLCMM](https://github.com/BLCM/OpenBLCMM) hex edit, or the
   [Sanity Saver](https://bl-sdk.github.io/mods/SanitySaver/) SDK mod — keep
   those in the Bank. Put that in the description/note so nobody loses gear
   by surprise.
