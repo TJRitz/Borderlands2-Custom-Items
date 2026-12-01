@@ -7,7 +7,7 @@
 
 Vitality relic with its health bonus part repeated across slots.
 
-> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Modded Vitality Relic](../screenshots/modded-vitality-relic.png)
 

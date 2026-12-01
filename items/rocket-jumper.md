@@ -7,7 +7,7 @@
 
 Self-knockback build for rocket jumping. Bring a huge shield.
 
-> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Rocket Jumper](../screenshots/rocket-jumper.png)
 

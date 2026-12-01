@@ -7,7 +7,7 @@
 
 Ahab (Gee's no-drop balance) hybrid with Norfleet and Badaboom parts stacked in.
 
-> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Insta-kill Launcher 2](../screenshots/insta-kill-launcher-2.png)
 

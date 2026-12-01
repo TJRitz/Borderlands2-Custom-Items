@@ -7,7 +7,7 @@
 
 Banshee with the Fleet part repeated in eight slots: +22 Fleet.
 
-> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Breakneck Banshee +22 Fleet](../screenshots/breakneck-banshee-plus22-fleet.png)
 

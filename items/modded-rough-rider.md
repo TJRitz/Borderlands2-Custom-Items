@@ -7,7 +7,7 @@
 
 Rough Rider with capacity driven to zero for Fleet builds.
 
-> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Modded Rough Rider](../screenshots/modded-rough-rider.png)
 

@@ -7,7 +7,7 @@
 
 Infinity with a slag elemental part — a combo the game never rolls. Authored from parts (the circulating 'slag' codes decode to Shock).
 
-> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Slag Infinity](../screenshots/slag-infinity.png)
 

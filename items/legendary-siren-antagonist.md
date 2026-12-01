@@ -7,7 +7,7 @@
 
 Legendary Siren built on Antagonist shield parts: cooldown and gun damage with the Antagonist's spike effect.
 
-> **Note:** Hybrid — unverified. Treat as Bank only unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod).
+> **Note:** Hybrid — unverified. Treat as Bank only unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod).
 
 ![Legendary Siren Antagonist](../screenshots/legendary-siren-antagonist.png)
 

@@ -7,7 +7,7 @@
 
 Shotgun 1340 balance firing infinite nukes.
 
-> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (Settings → Game Patches in this editor, OpenBLCMM hex edit, or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Unlimited-Ammo Nuke Shotgun](../screenshots/unlimited-ammo-nuke-shotgun.png)
 
