@@ -3,11 +3,11 @@
 - **Type:** Pistol
 - **Author:** TJ Ritz
 - **Added:** 2026-12-01
-- **Group:** Hybrids — Bank/CE only
+- **Group:** Hybrids — Bank / sanity check off
 
 Norfleet balance dressed as a Rubi — the old modded Rubi build.
 
-> **Note:** Hybrid — the game deletes it on load without the Cheat Engine bypass. Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Modded Rubi](../screenshots/modded-rubi.png)
 

@@ -57,7 +57,7 @@ body:
     id: description
     attributes:
       label: Description
-      description: What does it do, and what makes it modded? Say what it needs to work (a DLC, UCP or another mod, the Cheat Engine bypass for hybrids).
+      description: What does it do, and what makes it modded? Say what it needs to work (a DLC, UCP or another mod, the sanity check disabled (OpenBLCMM hex edit or Sanity Saver mod) for hybrids).
     validations:
       required: true
   - type: input

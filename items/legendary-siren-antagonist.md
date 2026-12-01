@@ -3,11 +3,11 @@
 - **Type:** Class Mod (Maya)
 - **Author:** TJ Ritz
 - **Added:** 2026-12-01
-- **Group:** Hybrids — Bank/CE only
+- **Group:** Hybrids — Bank / sanity check off
 
 Legendary Siren built on Antagonist shield parts: cooldown and gun damage with the Antagonist's spike effect.
 
-> **Note:** Hybrid. The poster claimed an unpatched sanity bypass; unverified — treat as Bank/CE only.
+> **Note:** Hybrid — unverified. Treat as Bank only unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod).
 
 ![Legendary Siren Antagonist](../screenshots/legendary-siren-antagonist.png)
 

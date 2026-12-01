@@ -3,11 +3,11 @@
 - **Type:** Pistol
 - **Author:** TJ Ritz
 - **Added:** 2026-12-01
-- **Group:** Hybrids — Bank/CE only
+- **Group:** Hybrids — Bank / sanity check off
 
 Infinity with fire-rate parts stacked to 38.2 (legit max is 10.4).
 
-> **Note:** Hybrid — the game deletes it on load without the Cheat Engine bypass. Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Infinity 38.2 Fire Rate](../screenshots/infinity-38-2-fire-rate.png)
 

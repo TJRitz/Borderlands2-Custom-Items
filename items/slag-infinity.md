@@ -3,11 +3,11 @@
 - **Type:** Pistol
 - **Author:** TJ Ritz
 - **Added:** 2026-12-01
-- **Group:** Hybrids — Bank/CE only
+- **Group:** Hybrids — Bank / sanity check off
 
 Infinity with a slag elemental part — a combo the game never rolls. Authored from parts (the circulating 'slag' codes decode to Shock).
 
-> **Note:** Hybrid — the game deletes it on load without the Cheat Engine bypass. Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Slag Infinity](../screenshots/slag-infinity.png)
 

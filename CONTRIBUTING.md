@@ -11,7 +11,7 @@ Thanks for sharing your gear. Here's how an item gets into the catalog.
    editor.
 3. **Description** — what the item does and what makes it modded, in a
    sentence or two. Say what it needs to work: a DLC, a game mod (UCP etc.),
-   or the Cheat Engine deletion-check bypass for hybrids.
+   or the sanity check disabled ([OpenBLCMM](https://github.com/BLCM/OpenBLCMM) hex edit or the [Sanity Saver](https://bl-sdk.github.io/mods/SanitySaver/) SDK mod) for hybrids.
 4. **Screenshot — required.** A picture of the item in game (item card or in
    hand). Any level is fine; what matters is seeing what the item looks
    like. **Submissions without a screenshot don't get merged.**

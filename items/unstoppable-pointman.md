@@ -3,11 +3,11 @@
 - **Type:** Class Mod (Axton)
 - **Author:** TJ Ritz
 - **Added:** 2026-12-01
-- **Group:** Hybrids — Bank/CE only
+- **Group:** Hybrids — Bank / sanity check off
 
 Pointman with Grit parts repeated — near-invincible with 5 points in Grit.
 
-> **Note:** Hybrid — the game deletes it on load without the Cheat Engine bypass. Keep it in the Bank.
+> **Note:** Hybrid — the game deletes it on load unless the sanity check is disabled (OpenBLCMM hex edit or the Sanity Saver SDK mod). Keep it in the Bank.
 
 ![Unstoppable Pointman](../screenshots/unstoppable-pointman.png)
 
